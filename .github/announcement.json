@@ -1,23 +1,20 @@
 {
-  "title": "Links Saga is live: first beta build",
-  "description": "A golf career that starts at the bottom: your old mentor Mac, a caddie on your bag, and one shot at a tour card.",
+  "title": "Links Saga: small update",
+  "description": "Quicker the second time, and a proper icon on your phone. Your career carries on where you left it.",
   "url": "https://linkssaga.com",
   "notes": [
-    {"heading": "What's in it", "items": [
-      "The Qualifier at Sandpine, then the first five tour events, from Kahiko Ridge to Piedmont Pines",
-      "A local nine and a practice ground to learn your swing",
-      "Prize money, a pro shop, sponsors and training",
-      "Playing partners, a gallery, and wind, rain and fog"
+    {"heading": "New", "items": [
+      "A hole you have played stays on your phone, so it loads faster next time and uses no data",
+      "Add the game to your Home Screen: it gets its own icon and opens full screen"
     ]},
-    {"heading": "Good to know", "items": [
-      "Your round saves after every shot, on the device you play on",
-      "It's built for a phone held upright. Better layouts for computers are coming",
-      "You can play past Piedmont, but those later courses are still being rebuilt"
+    {"heading": "On an iPhone", "items": [
+      "Open linkssaga.com in Safari, tap Share, then Add to Home Screen, and start your career from that icon",
+      "Already started in Safari? The icon may open without your career. Bring it over with the code in Options, under Careers",
+      "Playing in Safari itself? Come back at least once a week, or Safari may clear your career"
     ]},
     {"heading": "Try this", "items": [
-      "Play the opening lesson and the Qualifier, and tell us where you got stuck",
-      "Leave a round halfway, come back later, and check that everything is where you left it",
-      "Found something odd? A screenshot with the hole number helps most"
+      "Play a hole twice and tell us if the second start feels quicker",
+      "Open the game from the icon and tell us if anything is cut off at the top or bottom of the screen"
     ]}
   ]
 }
