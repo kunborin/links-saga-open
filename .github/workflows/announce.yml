@@ -1,5 +1,6 @@
 name: Announce on Discord
 # Posts .github/announcement.json to Discord each time that file changes on main.
+# Release notes go in "notes": [{"heading": "New", "items": ["..."]}].
 on:
   push:
     branches: [main]
@@ -11,16 +12,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Post
         env:
-          HOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          HOOK: ${{ secrets.GREENSKEEPER }}
         run: |
           if [ -z "$HOOK" ]; then
-            echo "::error::The DISCORD_WEBHOOK secret is not set."
+            echo "::error::The GREENSKEEPER secret is not set."
             exit 1
           fi
-          jq '{embeds: [{title, description, url, color: 15909967}], allowed_mentions: {parse: []}}' .github/announcement.json > /tmp/post.json
+          jq '{embeds: [{title, url, color: 15909967,
+            description: ([.description] + [(.notes // [])[] | "**\(.heading)**\n" + (.items | map("- " + .) | join("\n"))] | join("\n\n"))}],
+            allowed_mentions: {parse: []}}' .github/announcement.json > /tmp/post.json
           code=$(curl -sS -o /dev/null -w '%{http_code}' -H 'Content-Type: application/json' --data @/tmp/post.json "$HOOK?wait=true")
           echo "Discord answered $code"
           [ "$code" = 200 ]
