@@ -1,20 +1,26 @@
 {
-  "title": "Links Saga: small update",
-  "description": "Quicker the second time, and a proper icon on your phone. Your career carries on where you left it.",
+  "title": "Links Saga: a new first evening",
+  "description": "The start of a career is rebuilt, and the menus now fit a computer screen. Careers already started carry on where they were.",
   "url": "https://linkssaga.com",
   "notes": [
     {"heading": "New", "items": [
-      "A hole you have played stays on your phone, so it loads faster next time and uses no data",
-      "Add the game to your Home Screen: it gets its own icon and opens full screen"
+      "Pick your country when you make your golfer",
+      "Meet your friend and your rival before the Qualifier. Swap them or change how they look",
+      "The game tells you what is at stake: two rounds, top 24 and you're on tour",
+      "Play Standard or Relaxed. Relaxed has a wider strike window and softer nerves",
+      "On a computer, the menus and the Season page now fill the window",
+      "Greenwood Municipal: the town course where Mac taught you, rebuilt as nine holes",
+      "Send feedback now has a Share button, in Settings and in the Menu on a hole"
     ]},
-    {"heading": "On an iPhone", "items": [
-      "Open linkssaga.com in Safari, tap Share, then Add to Home Screen, and start your career from that icon",
-      "Already started in Safari? The icon may open without your career. Bring it over with the code in Options, under Careers",
-      "Playing in Safari itself? Come back at least once a week, or Safari may clear your career"
+    {"heading": "Fixed", "items": [
+      "American spelling and wording everywhere, and distances read yd",
+      "Players only talk about the final pairing when they are in it",
+      "Escape in the country list no longer closes the card behind it"
     ]},
     {"heading": "Try this", "items": [
-      "Play a hole twice and tell us if the second start feels quicker",
-      "Open the game from the icon and tell us if anything is cut off at the top or bottom of the screen"
+      "Start a new career: gear icon, Careers, New career. Tell us where you first felt lost",
+      "On a computer, open every menu and tell us if anything looks cut off",
+      "On an iPhone, press Share under Send feedback and tell us if it opens"
     ]}
   ]
 }
