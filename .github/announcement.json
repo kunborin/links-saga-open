@@ -1,23 +1,19 @@
 {
-  "title": "Links Saga: tougher field, fairer drops",
-  "description": "Your career carries on where you left it. An event you have already started finishes against the field it began with.",
+  "title": "Links Saga: iPad upright, and a note when there's an update",
+  "description": "Your career and any round in progress carry on where you left them.",
   "url": "https://linkssaga.com",
   "notes": [
     {"heading": "New", "items": [
-      "The best tour pros score a little lower, and the big hitters among them drive it farther",
-      "Driver from the fairway is now a real gamble: shorter, lower and harder to hit well. From the tee it plays as before",
-      "Spectators standing in your line walk aside before you or your partners swing"
+      "On an iPad or other tablet held upright, the game now fills the whole screen",
+      "When a new version comes out while the game is open, the home screen shows a green strip. Tap Update when you're ready. It never appears during a round"
     ]},
     {"heading": "Fixed", "items": [
-      "A penalty drop out of the thicket now gives you room to swing and a clear way back to the hole",
-      "After a playoff, the scorecard shows the partners you played with and how the playoff ended",
-      "The two traits suggested after the Qualifier now show up, with the reason for each",
-      "The next hole loads faster on Greenwood"
+      "Holding a tablet upright no longer shrinks the hole into a small window at the top"
     ]},
     {"heading": "Try this", "items": [
-      "Play a tour event and tell us if the leaders feel about right or too strong",
-      "Hit Driver off the fairway on a long par 5",
-      "If the game was already open, reload the page to get this version"
+      "Play a hole on a tablet held upright, then turn it sideways and back",
+      "Tell us if anything on a tablet feels slow or too small to tap",
+      "If the game was already open, reload the page once to get this version"
     ]}
   ]
 }
