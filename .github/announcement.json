@@ -1,26 +1,13 @@
 {
-  "title": "Links Saga: a new first evening",
-  "description": "The start of a career is rebuilt, and the menus now fit a computer screen. Careers already started carry on where they were.",
+  "title": "Links Saga: traits screen fix",
+  "description": "A small fix. Your career carries on where you left it.",
   "url": "https://linkssaga.com",
   "notes": [
-    {"heading": "New", "items": [
-      "Pick your country when you make your golfer",
-      "Meet your friend and your rival before the Qualifier. Swap them or change how they look",
-      "The game tells you what is at stake: two rounds, top 24 and you're on tour",
-      "Play Standard or Relaxed. Relaxed has a wider strike window and softer nerves",
-      "On a computer, the menus and the Season page now fill the window",
-      "Greenwood Municipal: the town course where Mac taught you, rebuilt as nine holes",
-      "Send feedback now has a Share button, in Settings and in the Menu on a hole"
-    ]},
     {"heading": "Fixed", "items": [
-      "American spelling and wording everywhere, and distances read yd",
-      "Players only talk about the final pairing when they are in it",
-      "Escape in the country list no longer closes the card behind it"
+      "Choosing your two traits after the Qualifier: the cards were squeezed into a thin strip. They now show at full width"
     ]},
     {"heading": "Try this", "items": [
-      "Start a new career: gear icon, Careers, New career. Tell us where you first felt lost",
-      "On a computer, open every menu and tell us if anything looks cut off",
-      "On an iPhone, press Share under Send feedback and tell us if it opens"
+      "Finish the Qualifier and pick your two traits. If the old screen still shows, reload the page"
     ]}
   ]
 }
