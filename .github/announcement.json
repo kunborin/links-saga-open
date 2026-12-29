@@ -1,13 +1,23 @@
 {
-  "title": "Links Saga: traits screen fix",
-  "description": "A small fix. Your career carries on where you left it.",
+  "title": "Links Saga: tougher field, fairer drops",
+  "description": "Your career carries on where you left it. An event you have already started finishes against the field it began with.",
   "url": "https://linkssaga.com",
   "notes": [
+    {"heading": "New", "items": [
+      "The best tour pros score a little lower, and the big hitters among them drive it farther",
+      "Driver from the fairway is now a real gamble: shorter, lower and harder to hit well. From the tee it plays as before",
+      "Spectators standing in your line walk aside before you or your partners swing"
+    ]},
     {"heading": "Fixed", "items": [
-      "Choosing your two traits after the Qualifier: the cards were squeezed into a thin strip. They now show at full width"
+      "A penalty drop out of the thicket now gives you room to swing and a clear way back to the hole",
+      "After a playoff, the scorecard shows the partners you played with and how the playoff ended",
+      "The two traits suggested after the Qualifier now show up, with the reason for each",
+      "The next hole loads faster on Greenwood"
     ]},
     {"heading": "Try this", "items": [
-      "Finish the Qualifier and pick your two traits. If the old screen still shows, reload the page"
+      "Play a tour event and tell us if the leaders feel about right or too strong",
+      "Hit Driver off the fairway on a long par 5",
+      "If the game was already open, reload the page to get this version"
     ]}
   ]
 }
