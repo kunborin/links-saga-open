@@ -1,19 +1,25 @@
 {
-  "title": "Links Saga: iPad upright, and a note when there's an update",
-  "description": "Your career and any round in progress carry on where you left them.",
+  "title": "Links Saga: a bigger swing meter and easier first hours",
+  "description": "Two updates went live today, and these notes cover both. Your career and any round in progress carry on where you left them.",
   "url": "https://linkssaga.com",
   "notes": [
     {"heading": "New", "items": [
-      "On an iPad or other tablet held upright, the game now fills the whole screen",
-      "When a new version comes out while the game is open, the home screen shows a green strip. Tap Update when you're ready. It never appears during a round"
+      "A bigger swing meter with its own Hold button below it, so your thumb no longer covers it. The landing picture is now on the left",
+      "More help in your first hour: the game shows what to do at the moment you need it",
+      "Earn your tour card and your clubhouse tells you so, with the first event ready to go"
     ]},
     {"heading": "Fixed", "items": [
-      "Holding a tablet upright no longer shrinks the hole into a small window at the top"
+      "A ball that stops in a small bush can now be played. It settles just beside the bush",
+      "The next hole opens faster",
+      "Rain and sea mist run much smoother, so your swing timing holds up in bad weather",
+      "In the trees, your caddie gives you the way out first. The long-grass lesson waits for a plain shot",
+      "After a win or a top-ten finish the clubhouse no longer says \"We'll get them next time\"",
+      "Smaller fixes to the caddie's lines and the XP badge"
     ]},
     {"heading": "Try this", "items": [
-      "Play a hole on a tablet held upright, then turn it sideways and back",
-      "Tell us if anything on a tablet feels slow or too small to tap",
-      "If the game was already open, reload the page once to get this version"
+      "To get this version, close every tab of the game once and open it again",
+      "Use the new Hold button and tell us if your thumb still gets in the way",
+      "Hit one into the trees on purpose and see if the advice makes sense"
     ]}
   ]
 }
