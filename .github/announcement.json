@@ -1,25 +1,21 @@
 {
-  "title": "Links Saga: a bigger swing meter and easier first hours",
-  "description": "Two updates went live today, and these notes cover both. Your career and any round in progress carry on where you left them.",
+  "title": "Links Saga is open to everyone",
+  "description": "Links Saga is a golf career game you play in your browser, on a phone, tablet or computer. It's free and there's nothing to install. Earn your tour card, then play a season against your rival and a full field of tour pros. This is an open beta, so tell us what you think.",
   "url": "https://linkssaga.com",
   "notes": [
-    {"heading": "New", "items": [
-      "A bigger swing meter with its own Hold button below it, so your thumb no longer covers it. The landing picture is now on the left",
-      "More help in your first hour: the game shows what to do at the moment you need it",
-      "Earn your tour card and your clubhouse tells you so, with the first event ready to go"
+    {"heading": "Ready to play", "items": [
+      "The first half of season one: the Qualifier at Sandpine, then Kahiko, Redgum, Saguaro, Saltmarsh and the first major at Piedmont",
+      "The second half is playable too, but those courses are still being polished"
     ]},
-    {"heading": "Fixed", "items": [
-      "A ball that stops in a small bush can now be played. It settles just beside the bush",
-      "The next hole opens faster",
-      "Rain and sea mist run much smoother, so your swing timing holds up in bad weather",
-      "In the trees, your caddie gives you the way out first. The long-grass lesson waits for a plain shot",
-      "After a win or a top-ten finish the clubhouse no longer says \"We'll get them next time\"",
-      "Smaller fixes to the caddie's lines and the XP badge"
+    {"heading": "Good to know", "items": [
+      "Your career is saved in the browser you play in. Keep using the same one, and don't clear its data",
+      "On an iPhone or iPad, add the game to your Home Screen before you start, and play from there. Safari can clear a career after about a week away",
+      "To move a career to another device, use the career code in Settings"
     ]},
     {"heading": "Try this", "items": [
-      "To get this version, close every tab of the game once and open it again",
-      "Use the new Hold button and tell us if your thumb still gets in the way",
-      "Hit one into the trees on purpose and see if the advice makes sense"
+      "Start a new career and tell us the first moment you didn't know what to do",
+      "Something odd or slow? Menu, then Send feedback, and tell us the course and hole",
+      "Share linkssaga.com with a friend who likes golf, or one who doesn't"
     ]}
   ]
 }
