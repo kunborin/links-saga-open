@@ -1,19 +1,46 @@
 {
-  "title": "Update: the Hold button is now optional",
-  "description": "A small update to Links Saga. If you're playing in a phone browser, you can now trade the Hold button for more view of the hole.",
+  "title": "Big update: eleven courses with new work, and the Royal Cup is here",
+  "description": "The biggest Links Saga update so far. Six courses are rebuilt, five are repainted, and there is a new team event after the season.",
   "url": "https://linkssaga.com",
   "notes": [
-    {"heading": "New", "items": [
-      "Hold button on or off: open the Menu during a round, or Settings in the clubhouse",
-      "With it off, press and hold the swing meter itself. The swing works the same way",
-      "The switch is for phones and tablets held upright, and it starts on"
-    ]},
-    {"heading": "Good to know", "items": [
-      "On small screens the Menu now has two columns",
-      "Your career carries on. If you have the game open, tap Update when the strip appears, or close and reopen it"
-    ]},
-    {"heading": "Try this", "items": [
-      "Play a hole each way and tell us which one you keep: Menu, then Send feedback"
-    ]}
+    {
+      "heading": "New",
+      "items": [
+        "Six rebuilt courses with new ground, greens and hole names where they needed them: Whinmouth, Coastal, Lingbourne, Twin Burns, Hinoki and Ironvale",
+        "Five repainted courses: Sandpine, Saltmarsh, Piedmont, Redgum and Saguaro. The holes keep their shape; the land around them looks much richer",
+        "The Royal Cup: after the Final, the USA plays the Internationals over two days. Finish high enough on points and you can play for your side",
+        "A new opening screen"
+      ]
+    },
+    {
+      "heading": "Changed",
+      "items": [
+        "Scores to beat are new on the rebuilt courses, because the holes are new",
+        "Over water, nerves show up only when the water is really in play",
+        "Moira tells you the carry you need when there is water to clear",
+        "Strong wind days are harder to play in"
+      ]
+    },
+    {
+      "heading": "Fixed",
+      "items": [
+        "After a water shot, your drop is moved to a spot with a playable shot",
+        "New players who tap Skip get to the first tee a few seconds sooner on a normal phone connection",
+        "The caddie keeps the same club advice when you leave a round and come back"
+      ]
+    },
+    {
+      "heading": "Good to know",
+      "items": [
+        "Your career carries on, and so does a round in progress. Tap Update when the strip appears, or close and reopen the game",
+        "The first opening and the first hole after the update take a few seconds longer while the new version loads. Later visits are quicker"
+      ]
+    },
+    {
+      "heading": "Try this",
+      "items": [
+        "Play a practice round at Twin Burns or Ironvale, then tell us which hole you liked and which felt unfair: Menu, then Send feedback"
+      ]
+    }
   ]
 }
