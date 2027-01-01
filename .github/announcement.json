@@ -1,45 +1,34 @@
 {
-  "title": "Big update: eleven courses with new work, and the Royal Cup is here",
-  "description": "The biggest Links Saga update so far. Six courses are rebuilt, five are repainted, and there is a new team event after the season.",
+  "title": "Links Saga update: warmer sand, easier hair colors, small-phone fixes",
+  "description": "A small update to clean up what we saw after this morning's big one. Your career and a round in progress carry on. If the game is open, tap Update, or close it and open it again.",
   "url": "https://linkssaga.com",
   "notes": [
     {
-      "heading": "New",
-      "items": [
-        "Six rebuilt courses with new ground, greens and hole names where they needed them: Whinmouth, Coastal, Lingbourne, Twin Burns, Hinoki and Ironvale",
-        "Five repainted courses: Sandpine, Saltmarsh, Piedmont, Redgum and Saguaro. The holes keep their shape; the land around them looks much richer",
-        "The Royal Cup: after the Final, the USA plays the Internationals over two days. Finish high enough on points and you can play for your side",
-        "A new opening screen"
-      ]
-    },
-    {
       "heading": "Changed",
       "items": [
-        "Scores to beat are new on the rebuilt courses, because the holes are new",
-        "Over water, nerves show up only when the water is really in play",
-        "Moira tells you the carry you need when there is water to clear",
-        "Strong wind days are harder to play in"
+        "Ironvale: the sand is now a warm cream instead of heavy brown. All 18 holes play exactly the same.",
+        "Repainted spots on Saltmarsh 3 and 4, Sandpine 10 and Piedmont 4, 9, 14 and 15.",
+        "Royal Cup: the score is explained in plainer words when the sides are level."
       ]
     },
     {
       "heading": "Fixed",
       "items": [
-        "After a water shot, your drop is moved to a spot with a playable shot",
-        "New players who tap Skip get to the first tee a few seconds sooner on a normal phone connection",
-        "The caddie keeps the same club advice when you leave a round and come back"
-      ]
-    },
-    {
-      "heading": "Good to know",
-      "items": [
-        "Your career carries on, and so does a round in progress. Tap Update when the strip appears, or close and reopen the game",
-        "The first opening and the first hole after the update take a few seconds longer while the new version loads. Later visits are quicker"
+        "Hair styles now show in the color you picked. Dark brown no longer looks red.",
+        "Hair and outfit colors are easier to see and tap when you make your golfer.",
+        "Shadows on sand no longer turn orange on Redgum, Twin Burns, Saltmarsh and Whinmouth.",
+        "Spectators stay out of the flower beds.",
+        "Every caddie claps along when a playing partner makes a birdie.",
+        "Small phones: the crowd at the tee is back on the last day, and the Nerves label in the Royal Cup no longer sits on the score.",
+        "The result word after a long putt should no longer cover the ball or the hole. Tell us if you still see it."
       ]
     },
     {
       "heading": "Try this",
       "items": [
-        "Play a practice round at Twin Burns or Ironvale, then tell us which hole you liked and which felt unfair: Menu, then Send feedback"
+        "Play a practice round at Ironvale and tell us what you think of the new sand.",
+        "Change your golfer's hair color and check that it looks the same on the course.",
+        "Anything odd? Menu, then Send feedback. The hole number helps a lot."
       ]
     }
   ]
