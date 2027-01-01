@@ -1,21 +1,19 @@
 {
-  "title": "Links Saga is open to everyone",
-  "description": "Links Saga is a golf career game you play in your browser, on a phone, tablet or computer. It's free and there's nothing to install. Earn your tour card, then play a season against your rival and a full field of tour pros. This is an open beta, so tell us what you think.",
+  "title": "Update: the Hold button is now optional",
+  "description": "A small update to Links Saga. If you're playing in a phone browser, you can now trade the Hold button for more view of the hole.",
   "url": "https://linkssaga.com",
   "notes": [
-    {"heading": "Ready to play", "items": [
-      "The first half of season one: the Qualifier at Sandpine, then Kahiko, Redgum, Saguaro, Saltmarsh and the first major at Piedmont",
-      "The second half is playable too, but those courses are still being polished"
+    {"heading": "New", "items": [
+      "Hold button on or off: open the Menu during a round, or Settings in the clubhouse",
+      "With it off, press and hold the swing meter itself. The swing works the same way",
+      "The switch is for phones and tablets held upright, and it starts on"
     ]},
     {"heading": "Good to know", "items": [
-      "Your career is saved in the browser you play in. Keep using the same one, and don't clear its data",
-      "On an iPhone or iPad, add the game to your Home Screen before you start, and play from there. Safari can clear a career after about a week away",
-      "To move a career to another device, use the career code in Settings"
+      "On small screens the Menu now has two columns",
+      "Your career carries on. If you have the game open, tap Update when the strip appears, or close and reopen it"
     ]},
     {"heading": "Try this", "items": [
-      "Start a new career and tell us the first moment you didn't know what to do",
-      "Something odd or slow? Menu, then Send feedback, and tell us the course and hole",
-      "Share linkssaga.com with a friend who likes golf, or one who doesn't"
+      "Play a hole each way and tell us which one you keep: Menu, then Send feedback"
     ]}
   ]
 }
