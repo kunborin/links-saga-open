@@ -1,33 +1,42 @@
 {
-  "title": "Links Saga update: warmer sand, easier hair colors, small-phone fixes",
-  "description": "A small update to clean up what we saw after this morning's big one. Your career and a round in progress carry on. If the game is open, tap Update, or close it and open it again.",
+  "title": "Links Saga update: greener gray days, a smarter caddie, and a proper ending when you win",
+  "description": "A bigger one. Your career and a round in progress carry on. If the game is open, tap Update, or close it and open it again.",
   "url": "https://linkssaga.com",
   "notes": [
     {
+      "heading": "New",
+      "items": [
+        "Win a tournament, or lose one in a playoff, and the story of your week comes first: the newspaper, Mac's letter and any new sponsor.",
+        "On the last day your caddie tells you when you take or lose the lead, and a label on the tee shows where you stand.",
+        "In strong wind, your caddie tells you when the shot needs more club.",
+        "The Hazard has more than 50 new lines. Mac and your rival have new ones too, and they fit how you are playing."
+      ]
+    },
+    {
       "heading": "Changed",
       "items": [
-        "Ironvale: the sand is now a warm cream instead of heavy brown. All 18 holes play exactly the same.",
-        "Repainted spots on Saltmarsh 3 and 4, Sandpine 10 and Piedmont 4, 9, 14 and 15.",
-        "Royal Cup: the score is explained in plainer words when the sides are level."
+        "Gray and rainy days keep their gray light, but the grass stays green.",
+        "Kahiko's grass is calmer to look at, and Redgum has more detail. Every hole plays the same.",
+        "Repainted spots at Hinoki 1, 3, 13 and 16, Coastal 11, 13 and 17, Sandpine 3 and 5, Whinmouth 16, Piedmont 17 and Twin Burns 10. They play the same too.",
+        "Clothing prizes wait until you sign your card, then show together with how you earned them.",
+        "Coming back to your career: the next hole starts loading while you are on Home."
       ]
     },
     {
       "heading": "Fixed",
       "items": [
-        "Hair styles now show in the color you picked. Dark brown no longer looks red.",
-        "Hair and outfit colors are easier to see and tap when you make your golfer.",
-        "Shadows on sand no longer turn orange on Redgum, Twin Burns, Saltmarsh and Whinmouth.",
-        "Spectators stay out of the flower beds.",
-        "Every caddie claps along when a playing partner makes a birdie.",
-        "Small phones: the crowd at the tee is back on the last day, and the Nerves label in the Royal Cup no longer sits on the score.",
-        "The result word after a long putt should no longer cover the ball or the hole. Tell us if you still see it."
+        "iPhones and iPads on older software (before iOS 16.4) could get stuck loading a round. Please tell us if yours still does.",
+        "Fairway numbers in the tour stats were too high.",
+        "On wet ground your caddie no longer says the ball will run.",
+        "Spectators move out of the way in time at Redgum 11 and Kahiko 11.",
+        "Royal Cup with the phone sideways: the score no longer covers the landing picture."
       ]
     },
     {
       "heading": "Try this",
       "items": [
-        "Play a practice round at Ironvale and tell us what you think of the new sand.",
-        "Change your golfer's hair color and check that it looks the same on the course.",
+        "Play a round in wind or rain and tell us if your caddie's advice helped.",
+        "On the last day, watch for the lead label on the tee.",
         "Anything odd? Menu, then Send feedback. The hole number helps a lot."
       ]
     }
